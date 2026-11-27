@@ -72,7 +72,7 @@ class GraduateStudent(Student):
 # Class & Object
 s1 = Student("Karim", "S001", "karim@example.com", 20, "Business")
 s2 = UndergraduateStudent("Rahim", "U101", "rahim@example.com", 19, "CSE", 2)
-s3 = GraduateStudent("Jobbar", "G201", "jobbar@example.com", 24, "CSE", "AI")
+s3 = GraduateStudent("Jobbar", "G201", "jobbar@example.com", 25, "CSE", "AI")
 
 s1.set_marks(50)
 s2.set_marks(50)
